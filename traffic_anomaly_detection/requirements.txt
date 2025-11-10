@@ -1,0 +1,7 @@
+torch
+pandas
+scikit-learn
+numpy
+pyyaml
+tab-transformer-pytorch
+joblib
